@@ -71,6 +71,7 @@
 | 体系的な基礎知識（生成AIパスポート合格） | [2026-03-17](https://x.com/ryojihido/status/2033810327981461585) |
 | 依存関係監査・サプライチェーン警戒 | 2026-03（ローカル記録）→ [IPS公開 05-13](https://x.com/ryojihido/status/2054517532191850715) |
 | ローカルLLM運用（LM Studio＋Gemma） | [2026-04-04](https://x.com/ryojihido/status/2040346962365718987) |
+| 行政書類支援CLIの自作（源内OSSの設計思想を移植） | [2026-04-24](https://note.com/ryojihido/n/n71c402a26c1f) |
 | AI同士の相互脆弱性検証（Codex×Claude Code×Grok） | [2026-04-30](https://x.com/ryojihido/status/2049907255450243094) |
 | 音声合成＋動画統合（TTS＋ffmpeg） | [2026-05-01](https://x.com/ryojihido/status/2050197122264477715) |
 | 隔離実行環境（WSL2＋Docker） | [2026-05-17](https://x.com/ryojihido/status/2055978639775375385) |
