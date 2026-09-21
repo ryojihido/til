@@ -28,6 +28,12 @@
 - [依拠性＆規約チェックツール](https://note.com/ryojihido/n/n3ae86ec1a76e)（2025-12）
   α・β利用者向けに作った、依拠性と規約のチェックツール（Google Cloud＋Gemini）。
 
+- [災害時、AIに聞くなら。](https://note.com/ryojihido/n/n9d2a97e3483f)（2026-07）
+  公式情報の出典・地域・時刻を確認し、未確認情報を区別するための質問の雛形。[Xでの公開記録（07-29）](https://x.com/ryojihido/status/2082123831771328835)。
+
+- [On-De-Mask](https://rhworks.booth.pm/items/8698874)（2026-08）
+  写真やスクリーンショットを外へ送る前に、顔や見せたくない情報をPC内で隠すWindowsアプリ。BOOTHで公開。[公開記録（08-09）](https://x.com/ryojihido/status/2086367317139800194) / [製品化の記録（08-13）](https://note.com/ryojihido/n/n1b2a19a34e1d)。
+
 ## その他の公開リポジトリ
 
 - [rhworks-site](https://github.com/ryojihido/rhworks-site)（2026-02）
