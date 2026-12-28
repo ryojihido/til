@@ -121,6 +121,10 @@ PC上で動かしていた仕組みを、スマートフォン・持ち歩くロ
 | Blenderでの失敗を、発生条件・修正案・検証範囲とともに記録 | [12-04](https://x.com/ryojihido/status/2128852280711737540) |
 | コードで作った動画の演出をMuseのSkillにまとめて再利用 | [12-06](https://x.com/ryojihido/status/2129558386836750778) |
 | 近赤外線の3帯域の観測値から疑似カラーの星図を描画（C++） | [12-13](https://ryojihido.github.io/perseus/) |
+| 3Dモデルとデザインシステムを使った30秒の映像制作 | [12-23](https://x.com/ryojihido/status/2135548825528160567) |
+| 期間別のページ取得を隔離試験で検証 | [12-24（ローカル）](timeline/2026.md) |
+| CLIP STUDIO PAINTでエージェントが3Dモデルのポーズを調整 | [12-25](https://x.com/ryojihido/status/2136380711049544075) |
+| 複数の開発環境からDotsが定期的に知見を集め、GitHubへ整理 | [12-26](https://x.com/ryojihido/status/2136720503104848191) |
 
 ## 通して見える学び方の型
 
